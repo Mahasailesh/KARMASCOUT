@@ -1,0 +1,16 @@
+{
+    "name": "karmascout",
+    "version": "1.0.0",
+    "description": "Community Intelligence & Engagement Platform — AI-powered Reddit lead discovery",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently \"pnpm --dir frontend dev\" \"cd backend && python -m uvicorn main:app --reload --port 8000\"",
+        "dev:frontend": "pnpm --dir frontend dev",
+        "dev:backend": "cd backend && python -m uvicorn main:app --reload --port 8000",
+        "build": "pnpm --dir frontend build",
+        "install:all": "pnpm install && cd backend && pip install -r requirements.txt"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
